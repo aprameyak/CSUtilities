@@ -38,7 +38,7 @@
     "sonner": "^1.5.0",
     "tailwind-merge": "^2.5.2",
     "tailwindcss-animate": "^1.0.7",
-    "wrangler": "^4.164.0"
+    "wrangler": "^4.171.0"
   },
   "keywords": [
     "computer-science",
